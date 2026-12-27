@@ -1,5 +1,27 @@
-node_modules
-dist
+# Dependencies
+node_modules/
+
+# Logs & Debug
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+debug/
+*.debug
+
+# Build & TypeScript cache
+dist/
+dist-ssr/
+*.tsbuildinfo
+
+# Environment & Secrets
 .env
 .env.*
 *.local
+
+# Editor / OS
+.DS_Store
+Thumbs.db
